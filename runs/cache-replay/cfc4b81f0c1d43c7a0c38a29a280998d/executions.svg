@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" role="img" aria-labelledby="title">
+<title id="title">SQL executions avoided through caching, not latency speedup</title>
+<rect width="900" height="450" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="36" y="44" font-size="25" font-weight="bold">Caching eliminates repeated SQL execution</text>
+<text x="36" y="72" font-size="15" fill="#475569">Mean executions per 24-call pass · 20 repetitions per condition</text>
+<path d="M180.0 95V303" stroke="#e2e8f0"/>
+<text x="180.0" y="327" text-anchor="middle" font-size="14">0</text>
+<path d="M300.0 95V303" stroke="#e2e8f0"/>
+<text x="300.0" y="327" text-anchor="middle" font-size="14">6</text>
+<path d="M420.0 95V303" stroke="#e2e8f0"/>
+<text x="420.0" y="327" text-anchor="middle" font-size="14">12</text>
+<path d="M540.0 95V303" stroke="#e2e8f0"/>
+<text x="540.0" y="327" text-anchor="middle" font-size="14">18</text>
+<path d="M660.0 95V303" stroke="#e2e8f0"/>
+<text x="660.0" y="327" text-anchor="middle" font-size="14">24</text>
+<text x="36" y="135" font-size="18">Direct</text>
+<rect x="180" y="110" width="480.0" height="38" rx="3" fill="#64748b"/>
+<text x="672.0" y="135" font-size="18" font-weight="bold">24</text>
+<text x="36" y="205" font-size="18">Cold</text>
+<rect x="180" y="180" width="180.0" height="38" rx="3" fill="#2563eb"/>
+<text x="372.0" y="205" font-size="18" font-weight="bold">9</text>
+<text x="720" y="205" font-size="16" fill="#2563eb">62.5% avoided</text>
+<text x="36" y="275" font-size="18">Warm</text>
+<path d="M180 250v38" stroke="#059669" stroke-width="3"/>
+<text x="192.0" y="275" font-size="18" font-weight="bold">0</text>
+<text x="720" y="275" font-size="16" fill="#059669">100% avoided</text>
+<text x="420" y="352" text-anchor="middle" font-size="14">SQL executions (cache lookups excluded)</text>
+<text x="36" y="391" font-size="15">All 1,440 measured results matched the original traces.</text>
+<text x="36" y="419" font-size="14" fill="#475569">Work avoided is not speedup. See companion latency chart for measured runtime.</text>
+</g></svg>

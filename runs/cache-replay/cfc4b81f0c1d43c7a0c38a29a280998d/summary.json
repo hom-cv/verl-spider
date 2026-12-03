@@ -1,0 +1,39 @@
+{
+  "repetitions": 20,
+  "calls_per_pass": 24,
+  "database_sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+  "sqlite_version": "3.51.0",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "source_run": "/Users/chaithatvanasrisawasd/Downloads/60913373-trace-20261106-085819",
+  "concurrency": 1,
+  "setup_timed": false,
+  "results_equal": true,
+  "direct": {
+    "median_ms": 0.1697295,
+    "p95_ms": 0.193917,
+    "median_pass_tool_ms": 4.133456499999999,
+    "total_tool_ms": 82.86163199999999,
+    "statuses": {
+      "off": 480
+    }
+  },
+  "cold": {
+    "median_ms": 0.199708,
+    "p95_ms": 0.610125,
+    "median_pass_tool_ms": 7.928790500000001,
+    "total_tool_ms": 161.27491799999993,
+    "statuses": {
+      "miss": 180,
+      "hit": 300
+    }
+  },
+  "warm": {
+    "median_ms": 0.18475,
+    "p95_ms": 0.21725,
+    "median_pass_tool_ms": 4.4462925,
+    "total_tool_ms": 90.22154800000003,
+    "statuses": {
+      "hit": 480
+    }
+  }
+}

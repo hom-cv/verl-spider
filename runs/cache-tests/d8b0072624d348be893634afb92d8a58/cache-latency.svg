@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="550" viewBox="0 0 960 550" role="img" aria-labelledby="title desc">
+  <title id="title">TVCache local smoke test: tool latency</title>
+  <desc id="desc">One cache miss took 5.731 milliseconds. One cache hit took 0.180 milliseconds. The SQL execution portion of the miss took 2.325 milliseconds. These are individual observations, not benchmark averages.</desc>
+  <rect width="960" height="550" fill="#f8fafc"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0f172a">
+    <text x="48" y="58" font-size="28" font-weight="700">TVCache: measured tool latency</text>
+    <text x="48" y="89" font-size="16" fill="#475569">Local SQLite + TVClient + Rust server · one miss, one hit · lower is better</text>
+    <g stroke="#e2e8f0" stroke-width="1">
+      <path d="M220 125V370 M320 125V370 M420 125V370 M520 125V370 M620 125V370 M720 125V370 M820 125V370"/>
+    </g>
+    <g font-size="14" fill="#64748b" text-anchor="middle">
+      <text x="220" y="395">0</text><text x="320" y="395">1</text>
+      <text x="420" y="395">2</text><text x="520" y="395">3</text>
+      <text x="620" y="395">4</text><text x="720" y="395">5</text>
+      <text x="820" y="395">6</text>
+      <text x="520" y="421">Milliseconds</text>
+    </g>
+    <g font-size="17">
+      <text x="48" y="171">Cache miss</text>
+      <text x="48" y="253">Cache hit</text>
+      <text x="48" y="335">SQL portion of miss</text>
+    </g>
+    <rect x="220" y="141" width="573.1208" height="44" rx="4" fill="#2563eb"/>
+    <rect x="220" y="223" width="17.9625" height="44" rx="3" fill="#059669"/>
+    <rect x="220" y="305" width="232.4542" height="44" rx="4" fill="#94a3b8"/>
+    <g font-size="18" font-weight="700">
+      <text x="805" y="170">5.731 ms</text>
+      <text x="251" y="252">0.180 ms</text>
+      <text x="466" y="334">2.325 ms</text>
+    </g>
+    <text x="48" y="466" font-size="16" font-weight="700">~32× lower latency for the hit versus the measured miss.</text>
+    <text x="48" y="494" font-size="14" fill="#475569">Miss includes lookup + SQL + insertion. SQL bar is a component, not an uncached baseline.</text>
+    <text x="48" y="518" font-size="14" fill="#475569">n = 1 per condition; warm-up effects uncontrolled. Not an end-to-end rollout speedup.</text>
+  </g>
+</svg>
