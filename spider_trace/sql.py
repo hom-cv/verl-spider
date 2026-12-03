@@ -29,8 +29,9 @@ def database_path(root, db_id):
     return path
 
 
-def connect(path):
-    return sqlite3.connect(Path(path).resolve().as_uri() + "?mode=ro", uri=True)
+def connect(path, *, immutable=False):
+    options = "?mode=ro&immutable=1" if immutable else "?mode=ro"
+    return sqlite3.connect(Path(path).resolve().as_uri() + options, uri=True)
 
 
 def _authorize(action, arg1, arg2, database, source):

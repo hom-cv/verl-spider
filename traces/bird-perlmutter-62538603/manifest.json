@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "dataset": "dev_20240627/dev.json",
+  "dataset_sha256": "630272f2b1c44d8cef2c3b246f623355cf0bbc1e832c81061df895530dfc2f06",
+  "databases": {
+    "california_schools": {
+      "path": "dev_20240627/dev_databases/california_schools/california_schools.sqlite",
+      "size_bytes": 11116544,
+      "sha256": "986817d793479801ed55133e55aa27e335422c0cd3866b54a3d6317b7c5f09c1"
+    },
+    "card_games": {
+      "path": "dev_20240627/dev_databases/card_games/card_games.sqlite",
+      "size_bytes": 261820416,
+      "sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227"
+    },
+    "codebase_community": {
+      "path": "dev_20240627/dev_databases/codebase_community/codebase_community.sqlite",
+      "size_bytes": 481419264,
+      "sha256": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d"
+    },
+    "debit_card_specializing": {
+      "path": "dev_20240627/dev_databases/debit_card_specializing/debit_card_specializing.sqlite",
+      "size_bytes": 34635776,
+      "sha256": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691"
+    },
+    "financial": {
+      "path": "dev_20240627/dev_databases/financial/financial.sqlite",
+      "size_bytes": 71294976,
+      "sha256": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e"
+    },
+    "formula_1": {
+      "path": "dev_20240627/dev_databases/formula_1/formula_1.sqlite",
+      "size_bytes": 22360064,
+      "sha256": "17185981cd747f6cdc374cb02a6096db3130e6ec2ddc582fe1686a28fb4c4c8a"
+    },
+    "student_club": {
+      "path": "dev_20240627/dev_databases/student_club/student_club.sqlite",
+      "size_bytes": 2641920,
+      "sha256": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77"
+    },
+    "superhero": {
+      "path": "dev_20240627/dev_databases/superhero/superhero.sqlite",
+      "size_bytes": 237568,
+      "sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1"
+    },
+    "thrombosis_prediction": {
+      "path": "dev_20240627/dev_databases/thrombosis_prediction/thrombosis_prediction.sqlite",
+      "size_bytes": 7327744,
+      "sha256": "e7e16d74b4731b4b8d33fdbe8c29cd5622620788ce8d1f335631f65fc7cf1db9"
+    },
+    "toxicology": {
+      "path": "dev_20240627/dev_databases/toxicology/toxicology.sqlite",
+      "size_bytes": 2678784,
+      "sha256": "f5fa7f21af1ad878ff8fef1b0582b8cb2d7ed63dbac65ff16d2ba05667650c5b"
+    }
+  },
+  "counts": {
+    "reads": 183240,
+    "bytes_read": 750351240,
+    "queries": 50,
+    "ok": 50
+  },
+  "db_id_filter": null,
+  "limit_per_pass": 25,
+  "passes": 2,
+  "shuffle_seed": 42,
+  "timeout_seconds": 30,
+  "connection_scope": "query",
+  "sqlite_mmap_bytes": 0,
+  "sqlite_immutable": true,
+  "kernel": "6.4.0-150600.23.143_15.0.50-cray_shasta_c",
+  "python": "3.14.10",
+  "sqlite": "3.54.1",
+  "strace": "strace -- version 5.14",
+  "collector_sha256": "c26c38636bd17f84808cff099e34d75b6854885ebd24d50afd795adee255d210"
+}

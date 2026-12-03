@@ -1,4 +1,75 @@
-# veRL Spider traces on Perlmutter
+# SQL traces on Perlmutter
+
+## BIRD SQLite system traces
+
+The [Perlmutter sample trace](traces/bird-perlmutter-62538603/) contains
+183,240 database reads from two passes over 25 BIRD dev queries.
+
+Replay the published BIRD dev SQL in a Perlmutter CPU job with Python 3.10+
+and Linux `strace` on `PATH`. Each call opens a fresh, read-only SQLite
+connection against an immutable snapshot, disables SQLite mmap, and consumes
+the complete result set.
+The replay runs serially and needs only Python's standard library.
+
+Stage the [BIRD dev release](https://bird-bench.github.io/) on the login node
+or copy an already extracted release into [Perlmutter scratch](https://docs.nersc.gov/filesystems/perlmutter-scratch/).
+
+```bash
+mkdir -p "$PSCRATCH/bird"
+curl --fail --location --retry 3 \
+  https://bird-bench.oss-cn-beijing.aliyuncs.com/dev.zip \
+  -o "$PSCRATCH/bird/dev.zip"
+unzip -n "$PSCRATCH/bird/dev.zip" -d "$PSCRATCH/bird"
+BIRD_DEV="$PSCRATCH/bird/dev_20240627"
+unzip -n "$BIRD_DEV/dev_databases.zip" -d "$BIRD_DEV"
+```
+
+From this repository's root on Perlmutter, confirm that the job environment
+has `python3` and `strace`, then submit a 25-query smoke job. Substitute
+your CPU allocation account for `mXXXX`. The batch script uses
+[Perlmutter's shared CPU queue](https://docs.nersc.gov/jobs/policy/#perlmutter-cpu).
+
+```bash
+module load conda
+source "$(conda info --base)/etc/profile.d/conda.sh"
+conda activate base
+python3 --version
+strace -V
+
+sbatch --account=mXXXX scripts/bird_perlmutter.sbatch \
+  --dataset "$BIRD_DEV/dev.json" \
+  --database-root "$BIRD_DEV/dev_databases" \
+  --output "$PSCRATCH/bird/runs/smoke-$(date -u +%Y%m%dT%H%M%SZ)" \
+  --limit 25 --shuffle-seed 42
+```
+
+For a full dev pass, omit `--limit`, use a new output directory, and extend the
+allocation with e.g. `sbatch --time=14:00:00 …` to cover the 30-second per-query
+budget plus tracing and postprocessing. The default order is the BIRD JSON
+order. `--shuffle-seed` shuffles before selection, `--db-id` restricts the
+workload to one database, and `--passes 2` replays the same ordered workload
+twice to model repeated demand. Replicate the same trace across policies.
+
+| Artifact | Contents |
+| --- | --- |
+| `syscalls.log` | Filtered raw `strace` output for the SQLite files and query-log end markers, with syscall payloads suppressed |
+| `queries.jsonl` | One row per SQL call, with `query_id`, source index, pass, SQL, elapsed time, and status or error |
+| `reads.jsonl` | One row per positive-length database `pread64`, in `seq` order, with `query_id`, `db_id`, byte offset, requested and returned sizes, and timestamp and duration in microseconds |
+| `manifest.json` | Completion record with counts, SQLite and tracer versions, workload settings, and SHA-256 fingerprints of the dataset and databases |
+
+For a block-cache simulator with block size `B`, expand each read into
+`(db_id, block_index)` references from `offset // B` through
+`(offset + bytes_read - 1) // B` inclusive. Retain repeated references and
+consume them in `seq` order. These requests cross the SQLite-to-kernel boundary
+and can already be served by the Linux page cache. They omit SQLite's internal
+cache hits, temporary files, Lustre readahead, and physical device I/O.
+`strace` affects timing and can affect which queries reach the cooperative
+`--timeout` cutoff. Reads issued before SQL errors or timeouts remain in the
+trace. Use `query_id` to choose whether to include those calls in the simulation.
+Wait for `manifest.json` before consuming a run. Use freshly extracted
+databases or fixed, checkpointed SQLite snapshots without journal/WAL sidecars.
+
+## Spider agent traces
 
 Run Qwen2.5-Coder-7B-Instruct through veRL's asynchronous tool agent loop on a small
 Spider subset. The model can explain its approach, execute SQL, inspect results,
