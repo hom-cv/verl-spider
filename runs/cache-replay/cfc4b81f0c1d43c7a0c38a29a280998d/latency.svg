@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510">
+<rect width="1000" height="510" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="40" y="48" font-size="26" font-weight="bold">Fixed-trace SQL replay: tool latency</text>
+<text x="40" y="78" font-size="16">20 repetitions × 24 calls per condition · lower is better</text>
+<text x="40" y="145" font-size="18">Direct</text>
+<rect x="200" y="120" width="127.50" height="36" fill="#64748b"/>
+<path d="M345.67 115v46" stroke="#64748b" stroke-width="3"/>
+<text x="790" y="135" font-size="15">median 0.170 ms</text>
+<text x="790" y="156" font-size="15">p95 0.194 ms</text>
+<text x="40" y="235" font-size="18">Cold</text>
+<rect x="200" y="210" width="150.02" height="36" fill="#2563eb"/>
+<path d="M658.33 205v46" stroke="#2563eb" stroke-width="3"/>
+<text x="790" y="225" font-size="15">median 0.200 ms</text>
+<text x="790" y="246" font-size="15">p95 0.610 ms</text>
+<text x="40" y="325" font-size="18">Warm</text>
+<rect x="200" y="300" width="138.79" height="36" fill="#059669"/>
+<path d="M363.20 295v46" stroke="#059669" stroke-width="3"/>
+<text x="790" y="315" font-size="15">median 0.185 ms</text>
+<text x="790" y="336" font-size="15">p95 0.217 ms</text>
+<text x="40" y="410" font-size="15">Bar = median; vertical marker = p95. Cold pass includes repeat-query hits.</text>
+<text x="40" y="438" font-size="15">Serial replay on this laptop; setup excluded; all results checked against source traces.</text>
+<text x="40" y="466" font-size="15">Not an LLM rollout speedup. SQLite/OS caches warmed before measurement.</text>
+</g></svg>
