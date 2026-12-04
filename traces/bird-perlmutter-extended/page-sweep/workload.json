@@ -1,0 +1,57 @@
+[
+  {
+    "db_id": "california_schools",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "card_games",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "codebase_community",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "debit_card_specializing",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "european_football_2",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "financial",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "student_club",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "thrombosis_prediction",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  },
+  {
+    "db_id": "toxicology",
+    "question_id": "all_used_pages",
+    "SQL": "SELECT sum(pgsize) FROM dbstat;"
+  }
+]

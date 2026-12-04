@@ -4,6 +4,9 @@
 
 The [Perlmutter sample trace](traces/bird-perlmutter-62538603/) contains
 183,240 database reads from two passes over 25 BIRD dev queries.
+The [extended traces](traces/bird-perlmutter-extended/) include the full BIRD
+dev replay and three cache-pressure workloads. The mixed pressure trace
+produced 68,025 evictions with a 1 GiB LRU cache and 4 KiB blocks.
 
 Replay the published BIRD dev SQL in a Perlmutter CPU job with Python 3.10+
 and Linux `strace` on `PATH`. Each call opens a fresh, read-only SQLite

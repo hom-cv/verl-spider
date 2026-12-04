@@ -1,0 +1,377 @@
+[
+  {
+    "db_id": "california_schools",
+    "question_id": "frpm",
+    "SQL": "SELECT sum(length(quote(\"CDSCode\")) + length(quote(\"Academic Year\")) + length(quote(\"County Code\")) + length(quote(\"District Code\")) + length(quote(\"School Code\")) + length(quote(\"County Name\")) + length(quote(\"District Name\")) + length(quote(\"School Name\")) + length(quote(\"District Type\")) + length(quote(\"School Type\")) + length(quote(\"Educational Option Type\")) + length(quote(\"NSLP Provision Status\")) + length(quote(\"Charter School (Y/N)\")) + length(quote(\"Charter School Number\")) + length(quote(\"Charter Funding Type\")) + length(quote(\"IRC\")) + length(quote(\"Low Grade\")) + length(quote(\"High Grade\")) + length(quote(\"Enrollment (K-12)\")) + length(quote(\"Free Meal Count (K-12)\")) + length(quote(\"Percent (%) Eligible Free (K-12)\")) + length(quote(\"FRPM Count (K-12)\")) + length(quote(\"Percent (%) Eligible FRPM (K-12)\")) + length(quote(\"Enrollment (Ages 5-17)\")) + length(quote(\"Free Meal Count (Ages 5-17)\")) + length(quote(\"Percent (%) Eligible Free (Ages 5-17)\")) + length(quote(\"FRPM Count (Ages 5-17)\")) + length(quote(\"Percent (%) Eligible FRPM (Ages 5-17)\")) + length(quote(\"2013-14 CALPADS Fall 1 Certification Status\"))) FROM \"frpm\" NOT INDEXED;"
+  },
+  {
+    "db_id": "california_schools",
+    "question_id": "satscores",
+    "SQL": "SELECT sum(length(quote(\"cds\")) + length(quote(\"rtype\")) + length(quote(\"sname\")) + length(quote(\"dname\")) + length(quote(\"cname\")) + length(quote(\"enroll12\")) + length(quote(\"NumTstTakr\")) + length(quote(\"AvgScrRead\")) + length(quote(\"AvgScrMath\")) + length(quote(\"AvgScrWrite\")) + length(quote(\"NumGE1500\"))) FROM \"satscores\" NOT INDEXED;"
+  },
+  {
+    "db_id": "california_schools",
+    "question_id": "schools",
+    "SQL": "SELECT sum(length(quote(\"CDSCode\")) + length(quote(\"NCESDist\")) + length(quote(\"NCESSchool\")) + length(quote(\"StatusType\")) + length(quote(\"County\")) + length(quote(\"District\")) + length(quote(\"School\")) + length(quote(\"Street\")) + length(quote(\"StreetAbr\")) + length(quote(\"City\")) + length(quote(\"Zip\")) + length(quote(\"State\")) + length(quote(\"MailStreet\")) + length(quote(\"MailStrAbr\")) + length(quote(\"MailCity\")) + length(quote(\"MailZip\")) + length(quote(\"MailState\")) + length(quote(\"Phone\")) + length(quote(\"Ext\")) + length(quote(\"Website\")) + length(quote(\"OpenDate\")) + length(quote(\"ClosedDate\")) + length(quote(\"Charter\")) + length(quote(\"CharterNum\")) + length(quote(\"FundingType\")) + length(quote(\"DOC\")) + length(quote(\"DOCType\")) + length(quote(\"SOC\")) + length(quote(\"SOCType\")) + length(quote(\"EdOpsCode\")) + length(quote(\"EdOpsName\")) + length(quote(\"EILCode\")) + length(quote(\"EILName\")) + length(quote(\"GSoffered\")) + length(quote(\"GSserved\")) + length(quote(\"Virtual\")) + length(quote(\"Magnet\")) + length(quote(\"Latitude\")) + length(quote(\"Longitude\")) + length(quote(\"AdmFName1\")) + length(quote(\"AdmLName1\")) + length(quote(\"AdmEmail1\")) + length(quote(\"AdmFName2\")) + length(quote(\"AdmLName2\")) + length(quote(\"AdmEmail2\")) + length(quote(\"AdmFName3\")) + length(quote(\"AdmLName3\")) + length(quote(\"AdmEmail3\")) + length(quote(\"LastUpdate\"))) FROM \"schools\" NOT INDEXED;"
+  },
+  {
+    "db_id": "card_games",
+    "question_id": "cards",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"artist\")) + length(quote(\"asciiName\")) + length(quote(\"availability\")) + length(quote(\"borderColor\")) + length(quote(\"cardKingdomFoilId\")) + length(quote(\"cardKingdomId\")) + length(quote(\"colorIdentity\")) + length(quote(\"colorIndicator\")) + length(quote(\"colors\")) + length(quote(\"convertedManaCost\")) + length(quote(\"duelDeck\")) + length(quote(\"edhrecRank\")) + length(quote(\"faceConvertedManaCost\")) + length(quote(\"faceName\")) + length(quote(\"flavorName\")) + length(quote(\"flavorText\")) + length(quote(\"frameEffects\")) + length(quote(\"frameVersion\")) + length(quote(\"hand\")) + length(quote(\"hasAlternativeDeckLimit\")) + length(quote(\"hasContentWarning\")) + length(quote(\"hasFoil\")) + length(quote(\"hasNonFoil\")) + length(quote(\"isAlternative\")) + length(quote(\"isFullArt\")) + length(quote(\"isOnlineOnly\")) + length(quote(\"isOversized\")) + length(quote(\"isPromo\")) + length(quote(\"isReprint\")) + length(quote(\"isReserved\")) + length(quote(\"isStarter\")) + length(quote(\"isStorySpotlight\")) + length(quote(\"isTextless\")) + length(quote(\"isTimeshifted\")) + length(quote(\"keywords\")) + length(quote(\"layout\")) + length(quote(\"leadershipSkills\")) + length(quote(\"life\")) + length(quote(\"loyalty\")) + length(quote(\"manaCost\")) + length(quote(\"mcmId\")) + length(quote(\"mcmMetaId\")) + length(quote(\"mtgArenaId\")) + length(quote(\"mtgjsonV4Id\")) + length(quote(\"mtgoFoilId\")) + length(quote(\"mtgoId\")) + length(quote(\"multiverseId\")) + length(quote(\"name\")) + length(quote(\"number\")) + length(quote(\"originalReleaseDate\")) + length(quote(\"originalText\")) + length(quote(\"originalType\")) + length(quote(\"otherFaceIds\")) + length(quote(\"power\")) + length(quote(\"printings\")) + length(quote(\"promoTypes\")) + length(quote(\"purchaseUrls\")) + length(quote(\"rarity\")) + length(quote(\"scryfallId\")) + length(quote(\"scryfallIllustrationId\")) + length(quote(\"scryfallOracleId\")) + length(quote(\"setCode\")) + length(quote(\"side\")) + length(quote(\"subtypes\")) + length(quote(\"supertypes\")) + length(quote(\"tcgplayerProductId\")) + length(quote(\"text\")) + length(quote(\"toughness\")) + length(quote(\"type\")) + length(quote(\"types\")) + length(quote(\"uuid\")) + length(quote(\"variations\")) + length(quote(\"watermark\"))) FROM \"cards\" NOT INDEXED;"
+  },
+  {
+    "db_id": "card_games",
+    "question_id": "foreign_data",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"flavorText\")) + length(quote(\"language\")) + length(quote(\"multiverseid\")) + length(quote(\"name\")) + length(quote(\"text\")) + length(quote(\"type\")) + length(quote(\"uuid\"))) FROM \"foreign_data\" NOT INDEXED;"
+  },
+  {
+    "db_id": "card_games",
+    "question_id": "legalities",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"format\")) + length(quote(\"status\")) + length(quote(\"uuid\"))) FROM \"legalities\" NOT INDEXED;"
+  },
+  {
+    "db_id": "card_games",
+    "question_id": "rulings",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"date\")) + length(quote(\"text\")) + length(quote(\"uuid\"))) FROM \"rulings\" NOT INDEXED;"
+  },
+  {
+    "db_id": "card_games",
+    "question_id": "set_translations",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"language\")) + length(quote(\"setCode\")) + length(quote(\"translation\"))) FROM \"set_translations\" NOT INDEXED;"
+  },
+  {
+    "db_id": "card_games",
+    "question_id": "sets",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"baseSetSize\")) + length(quote(\"block\")) + length(quote(\"booster\")) + length(quote(\"code\")) + length(quote(\"isFoilOnly\")) + length(quote(\"isForeignOnly\")) + length(quote(\"isNonFoilOnly\")) + length(quote(\"isOnlineOnly\")) + length(quote(\"isPartialPreview\")) + length(quote(\"keyruneCode\")) + length(quote(\"mcmId\")) + length(quote(\"mcmIdExtras\")) + length(quote(\"mcmName\")) + length(quote(\"mtgoCode\")) + length(quote(\"name\")) + length(quote(\"parentCode\")) + length(quote(\"releaseDate\")) + length(quote(\"tcgplayerGroupId\")) + length(quote(\"totalSetSize\")) + length(quote(\"type\"))) FROM \"sets\" NOT INDEXED;"
+  },
+  {
+    "db_id": "codebase_community",
+    "question_id": "badges",
+    "SQL": "SELECT sum(length(quote(\"Id\")) + length(quote(\"UserId\")) + length(quote(\"Name\")) + length(quote(\"Date\"))) FROM \"badges\" NOT INDEXED;"
+  },
+  {
+    "db_id": "codebase_community",
+    "question_id": "comments",
+    "SQL": "SELECT sum(length(quote(\"Id\")) + length(quote(\"PostId\")) + length(quote(\"Score\")) + length(quote(\"Text\")) + length(quote(\"CreationDate\")) + length(quote(\"UserId\")) + length(quote(\"UserDisplayName\"))) FROM \"comments\" NOT INDEXED;"
+  },
+  {
+    "db_id": "codebase_community",
+    "question_id": "postHistory",
+    "SQL": "SELECT sum(length(quote(\"Id\")) + length(quote(\"PostHistoryTypeId\")) + length(quote(\"PostId\")) + length(quote(\"RevisionGUID\")) + length(quote(\"CreationDate\")) + length(quote(\"UserId\")) + length(quote(\"Text\")) + length(quote(\"Comment\")) + length(quote(\"UserDisplayName\"))) FROM \"postHistory\" NOT INDEXED;"
+  },
+  {
+    "db_id": "codebase_community",
+    "question_id": "postLinks",
+    "SQL": "SELECT sum(length(quote(\"Id\")) + length(quote(\"CreationDate\")) + length(quote(\"PostId\")) + length(quote(\"RelatedPostId\")) + length(quote(\"LinkTypeId\"))) FROM \"postLinks\" NOT INDEXED;"
+  },
+  {
+    "db_id": "codebase_community",
+    "question_id": "posts",
+    "SQL": "SELECT sum(length(quote(\"Id\")) + length(quote(\"PostTypeId\")) + length(quote(\"AcceptedAnswerId\")) + length(quote(\"CreaionDate\")) + length(quote(\"Score\")) + length(quote(\"ViewCount\")) + length(quote(\"Body\")) + length(quote(\"OwnerUserId\")) + length(quote(\"LasActivityDate\")) + length(quote(\"Title\")) + length(quote(\"Tags\")) + length(quote(\"AnswerCount\")) + length(quote(\"CommentCount\")) + length(quote(\"FavoriteCount\")) + length(quote(\"LastEditorUserId\")) + length(quote(\"LastEditDate\")) + length(quote(\"CommunityOwnedDate\")) + length(quote(\"ParentId\")) + length(quote(\"ClosedDate\")) + length(quote(\"OwnerDisplayName\")) + length(quote(\"LastEditorDisplayName\"))) FROM \"posts\" NOT INDEXED;"
+  },
+  {
+    "db_id": "codebase_community",
+    "question_id": "tags",
+    "SQL": "SELECT sum(length(quote(\"Id\")) + length(quote(\"TagName\")) + length(quote(\"Count\")) + length(quote(\"ExcerptPostId\")) + length(quote(\"WikiPostId\"))) FROM \"tags\" NOT INDEXED;"
+  },
+  {
+    "db_id": "codebase_community",
+    "question_id": "users",
+    "SQL": "SELECT sum(length(quote(\"Id\")) + length(quote(\"Reputation\")) + length(quote(\"CreationDate\")) + length(quote(\"DisplayName\")) + length(quote(\"LastAccessDate\")) + length(quote(\"WebsiteUrl\")) + length(quote(\"Location\")) + length(quote(\"AboutMe\")) + length(quote(\"Views\")) + length(quote(\"UpVotes\")) + length(quote(\"DownVotes\")) + length(quote(\"AccountId\")) + length(quote(\"Age\")) + length(quote(\"ProfileImageUrl\"))) FROM \"users\" NOT INDEXED;"
+  },
+  {
+    "db_id": "codebase_community",
+    "question_id": "votes",
+    "SQL": "SELECT sum(length(quote(\"Id\")) + length(quote(\"PostId\")) + length(quote(\"VoteTypeId\")) + length(quote(\"CreationDate\")) + length(quote(\"UserId\")) + length(quote(\"BountyAmount\"))) FROM \"votes\" NOT INDEXED;"
+  },
+  {
+    "db_id": "debit_card_specializing",
+    "question_id": "customers",
+    "SQL": "SELECT sum(length(quote(\"CustomerID\")) + length(quote(\"Segment\")) + length(quote(\"Currency\"))) FROM \"customers\" NOT INDEXED;"
+  },
+  {
+    "db_id": "debit_card_specializing",
+    "question_id": "gasstations",
+    "SQL": "SELECT sum(length(quote(\"GasStationID\")) + length(quote(\"ChainID\")) + length(quote(\"Country\")) + length(quote(\"Segment\"))) FROM \"gasstations\" NOT INDEXED;"
+  },
+  {
+    "db_id": "debit_card_specializing",
+    "question_id": "products",
+    "SQL": "SELECT sum(length(quote(\"ProductID\")) + length(quote(\"Description\"))) FROM \"products\" NOT INDEXED;"
+  },
+  {
+    "db_id": "debit_card_specializing",
+    "question_id": "transactions_1k",
+    "SQL": "SELECT sum(length(quote(\"TransactionID\")) + length(quote(\"Date\")) + length(quote(\"Time\")) + length(quote(\"CustomerID\")) + length(quote(\"CardID\")) + length(quote(\"GasStationID\")) + length(quote(\"ProductID\")) + length(quote(\"Amount\")) + length(quote(\"Price\"))) FROM \"transactions_1k\" NOT INDEXED;"
+  },
+  {
+    "db_id": "debit_card_specializing",
+    "question_id": "yearmonth",
+    "SQL": "SELECT sum(length(quote(\"CustomerID\")) + length(quote(\"Date\")) + length(quote(\"Consumption\"))) FROM \"yearmonth\" NOT INDEXED;"
+  },
+  {
+    "db_id": "european_football_2",
+    "question_id": "Country",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"name\"))) FROM \"Country\" NOT INDEXED;"
+  },
+  {
+    "db_id": "european_football_2",
+    "question_id": "League",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"country_id\")) + length(quote(\"name\"))) FROM \"League\" NOT INDEXED;"
+  },
+  {
+    "db_id": "european_football_2",
+    "question_id": "Match",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"country_id\")) + length(quote(\"league_id\")) + length(quote(\"season\")) + length(quote(\"stage\")) + length(quote(\"date\")) + length(quote(\"match_api_id\")) + length(quote(\"home_team_api_id\")) + length(quote(\"away_team_api_id\")) + length(quote(\"home_team_goal\")) + length(quote(\"away_team_goal\")) + length(quote(\"home_player_X1\")) + length(quote(\"home_player_X2\")) + length(quote(\"home_player_X3\")) + length(quote(\"home_player_X4\")) + length(quote(\"home_player_X5\")) + length(quote(\"home_player_X6\")) + length(quote(\"home_player_X7\")) + length(quote(\"home_player_X8\")) + length(quote(\"home_player_X9\")) + length(quote(\"home_player_X10\")) + length(quote(\"home_player_X11\")) + length(quote(\"away_player_X1\")) + length(quote(\"away_player_X2\")) + length(quote(\"away_player_X3\")) + length(quote(\"away_player_X4\")) + length(quote(\"away_player_X5\")) + length(quote(\"away_player_X6\")) + length(quote(\"away_player_X7\")) + length(quote(\"away_player_X8\")) + length(quote(\"away_player_X9\")) + length(quote(\"away_player_X10\")) + length(quote(\"away_player_X11\")) + length(quote(\"home_player_Y1\")) + length(quote(\"home_player_Y2\")) + length(quote(\"home_player_Y3\")) + length(quote(\"home_player_Y4\")) + length(quote(\"home_player_Y5\")) + length(quote(\"home_player_Y6\")) + length(quote(\"home_player_Y7\")) + length(quote(\"home_player_Y8\")) + length(quote(\"home_player_Y9\")) + length(quote(\"home_player_Y10\")) + length(quote(\"home_player_Y11\")) + length(quote(\"away_player_Y1\")) + length(quote(\"away_player_Y2\")) + length(quote(\"away_player_Y3\")) + length(quote(\"away_player_Y4\")) + length(quote(\"away_player_Y5\")) + length(quote(\"away_player_Y6\")) + length(quote(\"away_player_Y7\")) + length(quote(\"away_player_Y8\")) + length(quote(\"away_player_Y9\")) + length(quote(\"away_player_Y10\")) + length(quote(\"away_player_Y11\")) + length(quote(\"home_player_1\")) + length(quote(\"home_player_2\")) + length(quote(\"home_player_3\")) + length(quote(\"home_player_4\")) + length(quote(\"home_player_5\")) + length(quote(\"home_player_6\")) + length(quote(\"home_player_7\")) + length(quote(\"home_player_8\")) + length(quote(\"home_player_9\")) + length(quote(\"home_player_10\")) + length(quote(\"home_player_11\")) + length(quote(\"away_player_1\")) + length(quote(\"away_player_2\")) + length(quote(\"away_player_3\")) + length(quote(\"away_player_4\")) + length(quote(\"away_player_5\")) + length(quote(\"away_player_6\")) + length(quote(\"away_player_7\")) + length(quote(\"away_player_8\")) + length(quote(\"away_player_9\")) + length(quote(\"away_player_10\")) + length(quote(\"away_player_11\")) + length(quote(\"goal\")) + length(quote(\"shoton\")) + length(quote(\"shotoff\")) + length(quote(\"foulcommit\")) + length(quote(\"card\")) + length(quote(\"cross\")) + length(quote(\"corner\")) + length(quote(\"possession\")) + length(quote(\"B365H\")) + length(quote(\"B365D\")) + length(quote(\"B365A\")) + length(quote(\"BWH\")) + length(quote(\"BWD\")) + length(quote(\"BWA\")) + length(quote(\"IWH\")) + length(quote(\"IWD\")) + length(quote(\"IWA\")) + length(quote(\"LBH\")) + length(quote(\"LBD\")) + length(quote(\"LBA\")) + length(quote(\"PSH\")) + length(quote(\"PSD\")) + length(quote(\"PSA\")) + length(quote(\"WHH\")) + length(quote(\"WHD\")) + length(quote(\"WHA\")) + length(quote(\"SJH\")) + length(quote(\"SJD\")) + length(quote(\"SJA\")) + length(quote(\"VCH\")) + length(quote(\"VCD\")) + length(quote(\"VCA\")) + length(quote(\"GBH\")) + length(quote(\"GBD\")) + length(quote(\"GBA\")) + length(quote(\"BSH\")) + length(quote(\"BSD\")) + length(quote(\"BSA\"))) FROM \"Match\" NOT INDEXED;"
+  },
+  {
+    "db_id": "european_football_2",
+    "question_id": "Player",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"player_api_id\")) + length(quote(\"player_name\")) + length(quote(\"player_fifa_api_id\")) + length(quote(\"birthday\")) + length(quote(\"height\")) + length(quote(\"weight\"))) FROM \"Player\" NOT INDEXED;"
+  },
+  {
+    "db_id": "european_football_2",
+    "question_id": "Player_Attributes",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"player_fifa_api_id\")) + length(quote(\"player_api_id\")) + length(quote(\"date\")) + length(quote(\"overall_rating\")) + length(quote(\"potential\")) + length(quote(\"preferred_foot\")) + length(quote(\"attacking_work_rate\")) + length(quote(\"defensive_work_rate\")) + length(quote(\"crossing\")) + length(quote(\"finishing\")) + length(quote(\"heading_accuracy\")) + length(quote(\"short_passing\")) + length(quote(\"volleys\")) + length(quote(\"dribbling\")) + length(quote(\"curve\")) + length(quote(\"free_kick_accuracy\")) + length(quote(\"long_passing\")) + length(quote(\"ball_control\")) + length(quote(\"acceleration\")) + length(quote(\"sprint_speed\")) + length(quote(\"agility\")) + length(quote(\"reactions\")) + length(quote(\"balance\")) + length(quote(\"shot_power\")) + length(quote(\"jumping\")) + length(quote(\"stamina\")) + length(quote(\"strength\")) + length(quote(\"long_shots\")) + length(quote(\"aggression\")) + length(quote(\"interceptions\")) + length(quote(\"positioning\")) + length(quote(\"vision\")) + length(quote(\"penalties\")) + length(quote(\"marking\")) + length(quote(\"standing_tackle\")) + length(quote(\"sliding_tackle\")) + length(quote(\"gk_diving\")) + length(quote(\"gk_handling\")) + length(quote(\"gk_kicking\")) + length(quote(\"gk_positioning\")) + length(quote(\"gk_reflexes\"))) FROM \"Player_Attributes\" NOT INDEXED;"
+  },
+  {
+    "db_id": "european_football_2",
+    "question_id": "Team",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"team_api_id\")) + length(quote(\"team_fifa_api_id\")) + length(quote(\"team_long_name\")) + length(quote(\"team_short_name\"))) FROM \"Team\" NOT INDEXED;"
+  },
+  {
+    "db_id": "european_football_2",
+    "question_id": "Team_Attributes",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"team_fifa_api_id\")) + length(quote(\"team_api_id\")) + length(quote(\"date\")) + length(quote(\"buildUpPlaySpeed\")) + length(quote(\"buildUpPlaySpeedClass\")) + length(quote(\"buildUpPlayDribbling\")) + length(quote(\"buildUpPlayDribblingClass\")) + length(quote(\"buildUpPlayPassing\")) + length(quote(\"buildUpPlayPassingClass\")) + length(quote(\"buildUpPlayPositioningClass\")) + length(quote(\"chanceCreationPassing\")) + length(quote(\"chanceCreationPassingClass\")) + length(quote(\"chanceCreationCrossing\")) + length(quote(\"chanceCreationCrossingClass\")) + length(quote(\"chanceCreationShooting\")) + length(quote(\"chanceCreationShootingClass\")) + length(quote(\"chanceCreationPositioningClass\")) + length(quote(\"defencePressure\")) + length(quote(\"defencePressureClass\")) + length(quote(\"defenceAggression\")) + length(quote(\"defenceAggressionClass\")) + length(quote(\"defenceTeamWidth\")) + length(quote(\"defenceTeamWidthClass\")) + length(quote(\"defenceDefenderLineClass\"))) FROM \"Team_Attributes\" NOT INDEXED;"
+  },
+  {
+    "db_id": "financial",
+    "question_id": "account",
+    "SQL": "SELECT sum(length(quote(\"account_id\")) + length(quote(\"district_id\")) + length(quote(\"frequency\")) + length(quote(\"date\"))) FROM \"account\" NOT INDEXED;"
+  },
+  {
+    "db_id": "financial",
+    "question_id": "card",
+    "SQL": "SELECT sum(length(quote(\"card_id\")) + length(quote(\"disp_id\")) + length(quote(\"type\")) + length(quote(\"issued\"))) FROM \"card\" NOT INDEXED;"
+  },
+  {
+    "db_id": "financial",
+    "question_id": "client",
+    "SQL": "SELECT sum(length(quote(\"client_id\")) + length(quote(\"gender\")) + length(quote(\"birth_date\")) + length(quote(\"district_id\"))) FROM \"client\" NOT INDEXED;"
+  },
+  {
+    "db_id": "financial",
+    "question_id": "disp",
+    "SQL": "SELECT sum(length(quote(\"disp_id\")) + length(quote(\"client_id\")) + length(quote(\"account_id\")) + length(quote(\"type\"))) FROM \"disp\" NOT INDEXED;"
+  },
+  {
+    "db_id": "financial",
+    "question_id": "district",
+    "SQL": "SELECT sum(length(quote(\"district_id\")) + length(quote(\"A2\")) + length(quote(\"A3\")) + length(quote(\"A4\")) + length(quote(\"A5\")) + length(quote(\"A6\")) + length(quote(\"A7\")) + length(quote(\"A8\")) + length(quote(\"A9\")) + length(quote(\"A10\")) + length(quote(\"A11\")) + length(quote(\"A12\")) + length(quote(\"A13\")) + length(quote(\"A14\")) + length(quote(\"A15\")) + length(quote(\"A16\"))) FROM \"district\" NOT INDEXED;"
+  },
+  {
+    "db_id": "financial",
+    "question_id": "loan",
+    "SQL": "SELECT sum(length(quote(\"loan_id\")) + length(quote(\"account_id\")) + length(quote(\"date\")) + length(quote(\"amount\")) + length(quote(\"duration\")) + length(quote(\"payments\")) + length(quote(\"status\"))) FROM \"loan\" NOT INDEXED;"
+  },
+  {
+    "db_id": "financial",
+    "question_id": "order",
+    "SQL": "SELECT sum(length(quote(\"order_id\")) + length(quote(\"account_id\")) + length(quote(\"bank_to\")) + length(quote(\"account_to\")) + length(quote(\"amount\")) + length(quote(\"k_symbol\"))) FROM \"order\" NOT INDEXED;"
+  },
+  {
+    "db_id": "financial",
+    "question_id": "trans",
+    "SQL": "SELECT sum(length(quote(\"trans_id\")) + length(quote(\"account_id\")) + length(quote(\"date\")) + length(quote(\"type\")) + length(quote(\"operation\")) + length(quote(\"amount\")) + length(quote(\"balance\")) + length(quote(\"k_symbol\")) + length(quote(\"bank\")) + length(quote(\"account\"))) FROM \"trans\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "circuits",
+    "SQL": "SELECT sum(length(quote(\"circuitId\")) + length(quote(\"circuitRef\")) + length(quote(\"name\")) + length(quote(\"location\")) + length(quote(\"country\")) + length(quote(\"lat\")) + length(quote(\"lng\")) + length(quote(\"alt\")) + length(quote(\"url\"))) FROM \"circuits\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "constructorResults",
+    "SQL": "SELECT sum(length(quote(\"constructorResultsId\")) + length(quote(\"raceId\")) + length(quote(\"constructorId\")) + length(quote(\"points\")) + length(quote(\"status\"))) FROM \"constructorResults\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "constructorStandings",
+    "SQL": "SELECT sum(length(quote(\"constructorStandingsId\")) + length(quote(\"raceId\")) + length(quote(\"constructorId\")) + length(quote(\"points\")) + length(quote(\"position\")) + length(quote(\"positionText\")) + length(quote(\"wins\"))) FROM \"constructorStandings\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "constructors",
+    "SQL": "SELECT sum(length(quote(\"constructorId\")) + length(quote(\"constructorRef\")) + length(quote(\"name\")) + length(quote(\"nationality\")) + length(quote(\"url\"))) FROM \"constructors\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "driverStandings",
+    "SQL": "SELECT sum(length(quote(\"driverStandingsId\")) + length(quote(\"raceId\")) + length(quote(\"driverId\")) + length(quote(\"points\")) + length(quote(\"position\")) + length(quote(\"positionText\")) + length(quote(\"wins\"))) FROM \"driverStandings\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "drivers",
+    "SQL": "SELECT sum(length(quote(\"driverId\")) + length(quote(\"driverRef\")) + length(quote(\"number\")) + length(quote(\"code\")) + length(quote(\"forename\")) + length(quote(\"surname\")) + length(quote(\"dob\")) + length(quote(\"nationality\")) + length(quote(\"url\"))) FROM \"drivers\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "lapTimes",
+    "SQL": "SELECT sum(length(quote(\"raceId\")) + length(quote(\"driverId\")) + length(quote(\"lap\")) + length(quote(\"position\")) + length(quote(\"time\")) + length(quote(\"milliseconds\"))) FROM \"lapTimes\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "pitStops",
+    "SQL": "SELECT sum(length(quote(\"raceId\")) + length(quote(\"driverId\")) + length(quote(\"stop\")) + length(quote(\"lap\")) + length(quote(\"time\")) + length(quote(\"duration\")) + length(quote(\"milliseconds\"))) FROM \"pitStops\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "qualifying",
+    "SQL": "SELECT sum(length(quote(\"qualifyId\")) + length(quote(\"raceId\")) + length(quote(\"driverId\")) + length(quote(\"constructorId\")) + length(quote(\"number\")) + length(quote(\"position\")) + length(quote(\"q1\")) + length(quote(\"q2\")) + length(quote(\"q3\"))) FROM \"qualifying\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "races",
+    "SQL": "SELECT sum(length(quote(\"raceId\")) + length(quote(\"year\")) + length(quote(\"round\")) + length(quote(\"circuitId\")) + length(quote(\"name\")) + length(quote(\"date\")) + length(quote(\"time\")) + length(quote(\"url\"))) FROM \"races\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "results",
+    "SQL": "SELECT sum(length(quote(\"resultId\")) + length(quote(\"raceId\")) + length(quote(\"driverId\")) + length(quote(\"constructorId\")) + length(quote(\"number\")) + length(quote(\"grid\")) + length(quote(\"position\")) + length(quote(\"positionText\")) + length(quote(\"positionOrder\")) + length(quote(\"points\")) + length(quote(\"laps\")) + length(quote(\"time\")) + length(quote(\"milliseconds\")) + length(quote(\"fastestLap\")) + length(quote(\"rank\")) + length(quote(\"fastestLapTime\")) + length(quote(\"fastestLapSpeed\")) + length(quote(\"statusId\"))) FROM \"results\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "seasons",
+    "SQL": "SELECT sum(length(quote(\"year\")) + length(quote(\"url\"))) FROM \"seasons\" NOT INDEXED;"
+  },
+  {
+    "db_id": "formula_1",
+    "question_id": "status",
+    "SQL": "SELECT sum(length(quote(\"statusId\")) + length(quote(\"status\"))) FROM \"status\" NOT INDEXED;"
+  },
+  {
+    "db_id": "student_club",
+    "question_id": "attendance",
+    "SQL": "SELECT sum(length(quote(\"link_to_event\")) + length(quote(\"link_to_member\"))) FROM \"attendance\" NOT INDEXED;"
+  },
+  {
+    "db_id": "student_club",
+    "question_id": "budget",
+    "SQL": "SELECT sum(length(quote(\"budget_id\")) + length(quote(\"category\")) + length(quote(\"spent\")) + length(quote(\"remaining\")) + length(quote(\"amount\")) + length(quote(\"event_status\")) + length(quote(\"link_to_event\"))) FROM \"budget\" NOT INDEXED;"
+  },
+  {
+    "db_id": "student_club",
+    "question_id": "event",
+    "SQL": "SELECT sum(length(quote(\"event_id\")) + length(quote(\"event_name\")) + length(quote(\"event_date\")) + length(quote(\"type\")) + length(quote(\"notes\")) + length(quote(\"location\")) + length(quote(\"status\"))) FROM \"event\" NOT INDEXED;"
+  },
+  {
+    "db_id": "student_club",
+    "question_id": "expense",
+    "SQL": "SELECT sum(length(quote(\"expense_id\")) + length(quote(\"expense_description\")) + length(quote(\"expense_date\")) + length(quote(\"cost\")) + length(quote(\"approved\")) + length(quote(\"link_to_member\")) + length(quote(\"link_to_budget\"))) FROM \"expense\" NOT INDEXED;"
+  },
+  {
+    "db_id": "student_club",
+    "question_id": "income",
+    "SQL": "SELECT sum(length(quote(\"income_id\")) + length(quote(\"date_received\")) + length(quote(\"amount\")) + length(quote(\"source\")) + length(quote(\"notes\")) + length(quote(\"link_to_member\"))) FROM \"income\" NOT INDEXED;"
+  },
+  {
+    "db_id": "student_club",
+    "question_id": "major",
+    "SQL": "SELECT sum(length(quote(\"major_id\")) + length(quote(\"major_name\")) + length(quote(\"department\")) + length(quote(\"college\"))) FROM \"major\" NOT INDEXED;"
+  },
+  {
+    "db_id": "student_club",
+    "question_id": "member",
+    "SQL": "SELECT sum(length(quote(\"member_id\")) + length(quote(\"first_name\")) + length(quote(\"last_name\")) + length(quote(\"email\")) + length(quote(\"position\")) + length(quote(\"t_shirt_size\")) + length(quote(\"phone\")) + length(quote(\"zip\")) + length(quote(\"link_to_major\"))) FROM \"member\" NOT INDEXED;"
+  },
+  {
+    "db_id": "student_club",
+    "question_id": "zip_code",
+    "SQL": "SELECT sum(length(quote(\"zip_code\")) + length(quote(\"type\")) + length(quote(\"city\")) + length(quote(\"county\")) + length(quote(\"state\")) + length(quote(\"short_state\"))) FROM \"zip_code\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "alignment",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"alignment\"))) FROM \"alignment\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "attribute",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"attribute_name\"))) FROM \"attribute\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "colour",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"colour\"))) FROM \"colour\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "gender",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"gender\"))) FROM \"gender\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "hero_attribute",
+    "SQL": "SELECT sum(length(quote(\"hero_id\")) + length(quote(\"attribute_id\")) + length(quote(\"attribute_value\"))) FROM \"hero_attribute\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "hero_power",
+    "SQL": "SELECT sum(length(quote(\"hero_id\")) + length(quote(\"power_id\"))) FROM \"hero_power\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "publisher",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"publisher_name\"))) FROM \"publisher\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "race",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"race\"))) FROM \"race\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "superhero",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"superhero_name\")) + length(quote(\"full_name\")) + length(quote(\"gender_id\")) + length(quote(\"eye_colour_id\")) + length(quote(\"hair_colour_id\")) + length(quote(\"skin_colour_id\")) + length(quote(\"race_id\")) + length(quote(\"publisher_id\")) + length(quote(\"alignment_id\")) + length(quote(\"height_cm\")) + length(quote(\"weight_kg\"))) FROM \"superhero\" NOT INDEXED;"
+  },
+  {
+    "db_id": "superhero",
+    "question_id": "superpower",
+    "SQL": "SELECT sum(length(quote(\"id\")) + length(quote(\"power_name\"))) FROM \"superpower\" NOT INDEXED;"
+  },
+  {
+    "db_id": "thrombosis_prediction",
+    "question_id": "Examination",
+    "SQL": "SELECT sum(length(quote(\"ID\")) + length(quote(\"Examination Date\")) + length(quote(\"aCL IgG\")) + length(quote(\"aCL IgM\")) + length(quote(\"ANA\")) + length(quote(\"ANA Pattern\")) + length(quote(\"aCL IgA\")) + length(quote(\"Diagnosis\")) + length(quote(\"KCT\")) + length(quote(\"RVVT\")) + length(quote(\"LAC\")) + length(quote(\"Symptoms\")) + length(quote(\"Thrombosis\"))) FROM \"Examination\" NOT INDEXED;"
+  },
+  {
+    "db_id": "thrombosis_prediction",
+    "question_id": "Laboratory",
+    "SQL": "SELECT sum(length(quote(\"ID\")) + length(quote(\"Date\")) + length(quote(\"GOT\")) + length(quote(\"GPT\")) + length(quote(\"LDH\")) + length(quote(\"ALP\")) + length(quote(\"TP\")) + length(quote(\"ALB\")) + length(quote(\"UA\")) + length(quote(\"UN\")) + length(quote(\"CRE\")) + length(quote(\"T-BIL\")) + length(quote(\"T-CHO\")) + length(quote(\"TG\")) + length(quote(\"CPK\")) + length(quote(\"GLU\")) + length(quote(\"WBC\")) + length(quote(\"RBC\")) + length(quote(\"HGB\")) + length(quote(\"HCT\")) + length(quote(\"PLT\")) + length(quote(\"PT\")) + length(quote(\"APTT\")) + length(quote(\"FG\")) + length(quote(\"PIC\")) + length(quote(\"TAT\")) + length(quote(\"TAT2\")) + length(quote(\"U-PRO\")) + length(quote(\"IGG\")) + length(quote(\"IGA\")) + length(quote(\"IGM\")) + length(quote(\"CRP\")) + length(quote(\"RA\")) + length(quote(\"RF\")) + length(quote(\"C3\")) + length(quote(\"C4\")) + length(quote(\"RNP\")) + length(quote(\"SM\")) + length(quote(\"SC170\")) + length(quote(\"SSA\")) + length(quote(\"SSB\")) + length(quote(\"CENTROMEA\")) + length(quote(\"DNA\")) + length(quote(\"DNA-II\"))) FROM \"Laboratory\" NOT INDEXED;"
+  },
+  {
+    "db_id": "thrombosis_prediction",
+    "question_id": "Patient",
+    "SQL": "SELECT sum(length(quote(\"ID\")) + length(quote(\"SEX\")) + length(quote(\"Birthday\")) + length(quote(\"Description\")) + length(quote(\"First Date\")) + length(quote(\"Admission\")) + length(quote(\"Diagnosis\"))) FROM \"Patient\" NOT INDEXED;"
+  },
+  {
+    "db_id": "toxicology",
+    "question_id": "atom",
+    "SQL": "SELECT sum(length(quote(\"atom_id\")) + length(quote(\"molecule_id\")) + length(quote(\"element\"))) FROM \"atom\" NOT INDEXED;"
+  },
+  {
+    "db_id": "toxicology",
+    "question_id": "bond",
+    "SQL": "SELECT sum(length(quote(\"bond_id\")) + length(quote(\"molecule_id\")) + length(quote(\"bond_type\"))) FROM \"bond\" NOT INDEXED;"
+  },
+  {
+    "db_id": "toxicology",
+    "question_id": "connected",
+    "SQL": "SELECT sum(length(quote(\"atom_id\")) + length(quote(\"atom_id2\")) + length(quote(\"bond_id\"))) FROM \"connected\" NOT INDEXED;"
+  },
+  {
+    "db_id": "toxicology",
+    "question_id": "molecule",
+    "SQL": "SELECT sum(length(quote(\"molecule_id\")) + length(quote(\"label\"))) FROM \"molecule\" NOT INDEXED;"
+  }
+]

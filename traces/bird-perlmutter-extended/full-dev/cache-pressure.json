@@ -1,0 +1,48 @@
+{
+  "queries": {
+    "ok": 1531,
+    "timeout": 3
+  },
+  "database_count": 11,
+  "reads": 12838250,
+  "bytes_read": 45979692811,
+  "block_size": 4096,
+  "block_references": 12838250,
+  "distinct_blocks": 207039,
+  "footprint_mib": 808.746,
+  "distinct_blocks_by_db": {
+    "financial": 13021,
+    "student_club": 633,
+    "codebase_community": 116283,
+    "california_schools": 2709,
+    "card_games": 45211,
+    "toxicology": 654,
+    "formula_1": 5394,
+    "debit_card_specializing": 4666,
+    "superhero": 47,
+    "thrombosis_prediction": 583,
+    "european_football_2": 17838
+  },
+  "lru": {
+    "256": {
+      "hits": 8225916,
+      "misses": 4612334,
+      "evictions": 4546798
+    },
+    "512": {
+      "hits": 10231446,
+      "misses": 2606804,
+      "evictions": 2475732
+    },
+    "768": {
+      "hits": 12537177,
+      "misses": 301073,
+      "evictions": 104465
+    },
+    "1024": {
+      "hits": 12631211,
+      "misses": 207039,
+      "evictions": 0
+    }
+  }
+}
