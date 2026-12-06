@@ -1,0 +1,10 @@
+{
+  "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "dataset_id": "bird-dev",
+  "dataset_revision": "630272f2b1c44d8cef2c3b246f623355cf0bbc1e832c81061df895530dfc2f06",
+  "database_root": "dev_20240627/dev_databases",
+  "samples": 5,
+  "db_id": "california_schools",
+  "database_sha256": "986817d793479801ed55133e55aa27e335422c0cd3866b54a3d6317b7c5f09c1"
+}

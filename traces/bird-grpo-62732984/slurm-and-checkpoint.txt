@@ -1,0 +1,6 @@
+checkpoints/global_step_15/actor/model_world_size_2_rank_0.pt 15231425291 bytes
+checkpoints/global_step_15/actor/model_world_size_2_rank_1.pt 15231425291 bytes
+JobID|State|ExitCode|Elapsed
+62732984|COMPLETED|0:0|00:12:24
+62732984.extern|COMPLETED|0:0|00:12:24
+62732984.0|COMPLETED|0:0|00:12:21

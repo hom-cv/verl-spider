@@ -72,6 +72,35 @@ trace. Use `query_id` to choose whether to include those calls in the simulation
 Wait for `manifest.json` before consuming a run. Use freshly extracted
 databases or fixed, checkpointed SQLite snapshots without journal/WAL sidecars.
 
+### BIRD post-training trace
+
+The [completed Perlmutter run](traces/bird-grpo-62732984/) includes
+60 training trajectories and 226 SQL tool calls.
+
+Use a separate checkout on Perlmutter for the BIRD GRPO run. It prepares
+five questions from `california_schools`, includes the BIRD evidence in
+the prompt, and samples four training rollouts per question in each of
+three epochs. Each step uses one question. The run writes its 60
+trajectories, per-step scores, and step-15 actor checkpoint to `runs/`.
+
+```bash
+bash scripts/setup.sh --prepare --bird-dev "$PSCRATCH/bird/dev_20240627" --limit 5
+# Run conda-pack from an environment that has the conda-pack command installed.
+export BIRD_GRPO_ENV_ARCHIVE="$PSCRATCH/verl-spider.tar.gz"
+conda-pack -n verl-spider --ignore-editable-packages -o "$BIRD_GRPO_ENV_ARCHIVE"
+sbatch --account=mXXXX --constraint='gpu&hbm80g' --time=02:00:00 \
+  --gpus-per-node=2 --cpus-per-task=64 \
+  --export=ALL,MODE=bird-grpo scripts/perlmutter.sbatch
+```
+
+If the project Conda environment is already installed, use
+`bash scripts/prepare.sh --bird-dev "$PSCRATCH/bird/dev_20240627" --limit 5`
+for preparation. The run skips validation to keep the capture training-only.
+The scores are training rewards on this five-question workload. The two GPUs
+hold the sharded optimizer states. The job unpacks the environment on the
+compute node and patches that copy of the pinned rollout stack to drain
+finished requests before releasing vLLM's KV cache between steps.
+
 ## Spider agent traces
 
 Run Qwen2.5-Coder-7B-Instruct through veRL's asynchronous tool agent loop on a small

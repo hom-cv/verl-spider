@@ -10,4 +10,9 @@
 #SBATCH --output=slurm-%j.out
 set -euo pipefail
 cd "${SLURM_SUBMIT_DIR:?Submit from the repository root}"
-srun --ntasks=1 --cpu-bind=none bash scripts/run.sh "${MODE:-trace}"
+if [[ "${MODE:-trace}" == bird-grpo ]]; then
+    srun --ntasks=1 --cpu-bind=none bash -l scripts/run_bird_grpo_node.sh \
+        "${BIRD_GRPO_ENV_ARCHIVE:?Provide a packed verl-spider Conda environment}"
+else
+    srun --ntasks=1 --cpu-bind=none bash scripts/run.sh "${MODE:-trace}"
+fi

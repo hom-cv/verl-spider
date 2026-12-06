@@ -22,7 +22,10 @@ class TracedSQLAgent(ToolAgentLoop):
     async def run(self, sampling_params, **kwargs):
         info = kwargs.get("extra_info", {})
         path = database_path(os.environ["SPIDER_DB_ROOT"], info["db_id"])
-        kwargs["raw_prompt"] = build_messages(question_from_messages(kwargs["raw_prompt"]), path)
+        kwargs["raw_prompt"] = build_messages(
+            question_from_messages(kwargs["raw_prompt"]), path,
+            info.get("evidence") or "None provided.",
+        )
         sampling_params = dict(sampling_params)
         # Delimit an action, without forcing the model to generate one.
         sampling_params.update(stop=["</sql>"], include_stop_str_in_output=True)
